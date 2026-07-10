@@ -1,0 +1,1 @@
+Hi GPT. I am making a Developer Conference home page by using HTML and CSS. I already made the navbar, heading section, meet the speaker section and price section. Now make me a section where visitor can easliy know about the schedule event on this conference day. Must be include time and event name.. make me html and css file for this section
