@@ -14,6 +14,7 @@
     justify-content: space-between;
     margin: auto;
     width: 1200px;
+    height: 98px;
     padding: 30px;
     align-items: center;
 }
@@ -61,4 +62,64 @@
 .font-bold{
     font-weight: 600;
     font-size: 20px;
+}
+
+/* Main Heading Section */
+
+.section-heading{
+    width: 1550px;
+    height: 785px;
+    background-image: 
+     linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.8) 0%,
+            rgba(0, 0, 0, 0.6) 35%,
+            rgba(0, 0, 0, 0.2) 70%,
+            rgba(0, 0, 0, 0) 100%
+        ),
+    url(./assets/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: -80px; */
+   
+}
+.section-heading-1, .section-heading-2, .section-heading-3{
+    text-align: center;
+}
+
+.section-heading-1{
+    height: 95px;
+    width: 960px;
+    font-weight: 600;
+    font-size: 80px;
+    color: rgba(255, 255, 255, 1);
+    margin: auto;
+    padding-top: 80px;
+}
+
+.section-heading-2{
+    height: 108px;
+    width: 830px;
+    font-size: 22px;
+    margin: auto;
+    color: rgba(255, 255, 255, 1);
+    padding-top: 80px;
+
+}
+
+.section-heading-3{
+padding-top: 320px;
+}
+
+.heading-register{
+    height: 75px;
+    width: 282px;
+    padding: 12px;
+    background-color: rgba(29, 78, 216, 1);
+    color: rgba(255, 255, 255, 1);
+    border-radius: 10px;
+    border: none;
+    font-size: 25px;
+    font-weight: 600;
+
 }
